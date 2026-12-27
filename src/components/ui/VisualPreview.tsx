@@ -1,0 +1,11 @@
+"use client";
+import Link from "next/link";
+import * as Dialog from "@radix-ui/react-dialog";
+import type { ShowcaseProject } from "@/components/work/ProjectExplorer";
+import styles from "./VisualPreview.module.scss";
+export function ProjectQuickLook({ project }: {project:ShowcaseProject}) {
+ return <Dialog.Root><Dialog.Trigger className={styles.quickButton} aria-label={"Quick look: "+project.title}>Quick look <span>+</span></Dialog.Trigger><Dialog.Portal><Dialog.Overlay className={styles.overlay}/><Dialog.Content className={styles.dialog}><Dialog.Close className={styles.close} aria-label="Close project preview">×</Dialog.Close><div className={styles.previewImage}><img src={project.image} alt={project.title+": "+project.visualType.toLowerCase()}/></div><div className={styles.copy}><span className={styles.label}>{project.platform} / {project.category}</span><Dialog.Title className={styles.title}>{project.title}</Dialog.Title><Dialog.Description className={styles.description}>{project.summary}</Dialog.Description><p className={styles.tech}>{project.technologies}</p><Dialog.Close asChild><Link className={styles.openCase} href={"/work/"+project.slug}>Read the full case study ↗</Link></Dialog.Close></div></Dialog.Content></Dialog.Portal></Dialog.Root>;
+}
+export function ImagePreview({ src,alt,index }: {src:string;alt:string;index:number}) {
+ return <Dialog.Root><Dialog.Trigger className={styles.galleryButton} aria-label={"View image: "+alt}><div><img src={src} alt={alt} loading={index<4?"eager":"lazy"}/><span>↗</span></div><span className={styles.galleryCaption}><small>{String(index+1).padStart(2,"0")}</small>{alt}</span></Dialog.Trigger><Dialog.Portal><Dialog.Overlay className={styles.overlay}/><Dialog.Content className={styles.imageDialog}><Dialog.Close className={styles.close} aria-label="Close image preview">×</Dialog.Close><Dialog.Title className={styles.imageTitle}>Workflow / {String(index+1).padStart(2,"0")}</Dialog.Title><Dialog.Description className={styles.description}>{alt}</Dialog.Description><img src={src} alt={alt}/><a href={src} target="_blank" rel="noreferrer" className={styles.fullSize}>Open full-size image ↗</a></Dialog.Content></Dialog.Portal></Dialog.Root>;
+}

@@ -1,0 +1,53 @@
+---
+title: "Support & maintenance orchestration"
+publishedAt: "2026-10-10"
+tag: "Business Operations"
+summary: "Connected support issues and maintenance tasks across dashboards, Asana, MySQL, and Slack."
+images:
+  - "/work/support-dashboard-task-orchestration.svg"
+  - "/work/support-dashboard-task-orchestration-workflow.svg"
+---
+
+## The challenge
+
+Connected support issues and maintenance tasks across dashboards, Asana, MySQL, and Slack.
+
+## System architecture
+
+Issue created → Assign & synchronize → Track completion.
+
+## What the system does
+
+- Creates Asana tasks and Slack notifications from support dashboard issues.
+- Related completion and cancellation workflows synchronize task state back to MySQL.
+- Maintenance workflows cover task creation and completion for multiple operational teams.
+- A dedicated workflow registers the Asana webhook used by the dashboard integration.
+
+## Technologies
+
+n8n, Asana, MySQL, Slack.
+
+## Business purpose
+
+Connect issue intake, task ownership, and completion tracking.
+
+## Included workflows
+
+This case study brings related components from the supplied Business Operations archive together.
+
+- Asana Task Completed → Update Maintenance Task in MySQL
+- Maintenance Task Completion Workflow
+- 360 Stays Maintenance Task Automation
+- Luxaura UK Maintenance Task Automation
+- Luxaura UAE Maintenance Task Automation
+- Support Dashboard – Issue Created → Asana + Slack
+- 2 - Support Dashboard – Asana Completed → MySQL Update
+- Support Dashboard – Register Asana Webhook (Run Once)
+- 3 - Support Dashboard – Task Cancelled → Mark Asana Complete
+
+
+## Implementation evidence
+
+The workflow map is rendered from the supplied n8n export. It preserves the node names, node positions, and connection structure. The implementation uses MySQL, Asana, HTTP / API, Slack, Webhook.
+
+[Open the full workflow map](/work/support-dashboard-task-orchestration-workflow.svg).

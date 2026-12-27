@@ -1,0 +1,75 @@
+---
+title: "Jarvis — AI operations assistant"
+publishedAt: "2026-10-10"
+tag: "AI & Agents"
+summary: "A conversational command center for Slack, Asana, support tasks, and company knowledge."
+images:
+  - "/work/jarvis-ai-operations-assistant.svg"
+  - "/work/jarvis-ai-operations-assistant-workflow.svg"
+---
+
+## The challenge
+
+A conversational command center for Slack, Asana, support tasks, and company knowledge.
+
+## System architecture
+
+Ask in natural language → Route to the right tool → Act across business systems.
+
+## What the system does
+
+- A webhook-based agent uses GPT-4o mini, conversation memory, and callable workflows to translate requests into actions.
+- Slack tools list channels, summarize conversations, resolve users, and send messages.
+- Asana and MySQL tools retrieve tasks, flag overdue work, create support issues, and update status.
+- The extended toolset searches and reads Drive documents, extracts meeting actions from PDFs and images, and routes facilities requests from Slack.
+- An ElevenLabs text-to-speech workflow returns audio responses.
+
+## Technologies
+
+n8n, OpenAI, Slack, Asana, MySQL, Google Drive, ElevenLabs.
+
+## Business purpose
+
+Bring everyday operational work into one conversational interface.
+
+## Included workflows
+
+This case study brings related components from the supplied Business Operations archive together.
+
+- JARVIS — AI Agent Master Workflow
+- JARVIS — Main Agent
+- 2 - JARVIS Tool — get_slack_channels
+- 3 - JARVIS Tool — summarise_channel
+- 4 - JARVIS Tool — send_slack_message
+- 5 - JARVIS Tool — create_support_task
+- 6 - JARVIS Tool — get_support_tasks
+- 7 - JARVIS Tool — update_task_status
+- 8 - JARVIS Tool — get_asana_tasks
+- 9 - JARVIS Tool — get_overdue_tasks
+- 10 - JARVIS Tool — send_asana_reminder
+- 11 - JARVIS — TTS (ElevenLabs)
+- el_01_get_slack_channels
+- el_02_summarise_channel
+- el_03_send_slack_message
+- el_04_create_support_task
+- el_05_get_asana_tasks
+- el_06_get_overdue_tasks
+- el_07_send_asana_reminder
+- el_08_get_slack_users
+- el_09_get_task_comments
+- el_10_get_person_team
+- el_11_process_meeting_notes
+- el_12_get_drive_files
+- el_13_read_drive_file
+- el_14_facilities_slack_listener
+
+## Jarvis 2.0 tool documentation
+
+The accompanying Jarvis materials document Slack channel discovery and summaries, message sending, support task creation, Asana task retrieval, task comments, person-to-team resolution, meeting-note processing, Drive search and file reading, a facilities listener, and memory retrieval and extraction.
+
+
+## Implementation evidence
+
+The workflow map is rendered from the supplied n8n export. It preserves the node names, node positions, and connection structure. The implementation uses Webhook, AI Agent, OpenAI, Memory, Slack, Asana.
+
+[Open the full workflow map](/work/jarvis-ai-operations-assistant-workflow.svg).

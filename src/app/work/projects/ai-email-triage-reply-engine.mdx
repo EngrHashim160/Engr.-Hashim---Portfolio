@@ -1,0 +1,45 @@
+---
+title: "AI email triage & reply engine"
+publishedAt: "2026-10-10"
+tag: "AI & Agents"
+summary: "An inbox workflow that classifies messages, checks calendar context, and generates replies."
+images:
+  - "/work/ai-email-triage-reply-engine.svg"
+  - "/work/ai-email-triage-reply-engine-workflow.svg"
+---
+
+## The challenge
+
+An inbox workflow that classifies messages, checks calendar context, and generates replies.
+
+## System architecture
+
+Incoming email → Classify + calendar context → Reply + activity log.
+
+## What the system does
+
+- Watches Gmail for incoming messages and cleans the email content.
+- Classifies emails with OpenAI and filters for actionable messages.
+- For calendar-related requests, retrieves the next seven days of calendar context.
+- Generates and sends a contextual reply, triggers Drive ingestion for attachments, and logs activity to Google Sheets.
+
+## Technologies
+
+n8n, Gmail, OpenAI, Google Calendar, Google Sheets.
+
+## Business purpose
+
+Coordinate email handling, scheduling context, and activity tracking.
+
+## Included workflows
+
+This case study brings related components from the supplied Business Operations archive together.
+
+- 1A - Email Triage and Reply Engine
+
+
+## Implementation evidence
+
+The workflow map is rendered from the supplied n8n export. It preserves the node names, node positions, and connection structure. The implementation uses Gmail, OpenAI, Calendar, Google Sheets.
+
+[Open the full workflow map](/work/ai-email-triage-reply-engine-workflow.svg).

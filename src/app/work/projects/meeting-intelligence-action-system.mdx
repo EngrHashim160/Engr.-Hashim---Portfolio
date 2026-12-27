@@ -1,0 +1,45 @@
+---
+title: "Meeting intelligence & follow-up"
+publishedAt: "2026-10-10"
+tag: "AI & Agents"
+summary: "Turns meeting notes and transcripts into structured actions, team assignments, and shared updates."
+images:
+  - "/work/meeting-intelligence-action-system.svg"
+  - "/work/meeting-intelligence-action-system-workflow.svg"
+---
+
+## The challenge
+
+Turns meeting notes and transcripts into structured actions, team assignments, and shared updates.
+
+## System architecture
+
+Notes + transcript → Analyze & assign → Asana tasks + recap.
+
+## What the system does
+
+- A Google Drive trigger retrieves meeting notes and transcripts.
+- The workflow combines context and uses an OpenAI-backed analysis agent with structured output.
+- Team directory data enriches extracted actions and routes them to relevant Asana projects.
+- Meeting information is archived in Google Sheets and task updates are posted to Slack.
+
+## Technologies
+
+n8n, OpenAI, Google Drive, Google Sheets, Asana, Slack.
+
+## Business purpose
+
+Connect meeting conversations to owned follow-up actions.
+
+## Included workflows
+
+This case study brings related components from the supplied Business Operations archive together.
+
+- Gemini Meeting Automation
+
+
+## Implementation evidence
+
+The workflow map is rendered from the supplied n8n export. It preserves the node names, node positions, and connection structure. The implementation uses Google Drive, AI Agent, OpenAI, Google Sheets, Asana, Slack.
+
+[Open the full workflow map](/work/meeting-intelligence-action-system-workflow.svg).

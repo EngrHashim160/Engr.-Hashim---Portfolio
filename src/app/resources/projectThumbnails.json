@@ -1,0 +1,425 @@
+{
+  "ai-email-triage-reply-engine": {
+    "title": "AI email triage",
+    "icon": "email",
+    "steps": [
+      "Incoming email",
+      "Classify intent",
+      "Draft a reply"
+    ]
+  },
+  "ai-outreach-content-automation": {
+    "title": "Outreach & content",
+    "icon": "send",
+    "steps": [
+      "Find and qualify",
+      "Approve leads",
+      "Enroll and publish"
+    ]
+  },
+  "ai-property-assistant": {
+    "title": "AI property search",
+    "icon": "home",
+    "steps": [
+      "Ask about a property",
+      "Search listings",
+      "Answer with context"
+    ]
+  },
+  "ai-recruitment-resume-analysis": {
+    "title": "AI resume analysis",
+    "icon": "document",
+    "steps": [
+      "Resume and role",
+      "Evaluate fit",
+      "Rank candidates"
+    ]
+  },
+  "ai-smart-agriculture-mobile-app": {
+    "title": "Smart farming app",
+    "icon": "leaf",
+    "steps": [
+      "Crop and soil inputs",
+      "Analyze conditions",
+      "Guide farm decisions"
+    ]
+  },
+  "ai-support-order-tracking": {
+    "title": "AI order support",
+    "icon": "package",
+    "steps": [
+      "Customer asks",
+      "Find order or answer",
+      "Respond or hand off"
+    ]
+  },
+  "automated-career-blog-engine": {
+    "title": "Arabic career blog",
+    "icon": "document",
+    "steps": [
+      "Choose a topic",
+      "Write and illustrate",
+      "Publish to WordPress"
+    ]
+  },
+  "business-operations-suite": {
+    "title": "Connected operations",
+    "icon": "grid",
+    "steps": [
+      "Cross-team events",
+      "Coordinate systems",
+      "Update the teams"
+    ]
+  },
+  "catalogue-image-generation": {
+    "title": "AI catalogue images",
+    "icon": "photo",
+    "steps": [
+      "Google Sheets rows",
+      "Generate product art",
+      "Save to Google Drive"
+    ]
+  },
+  "crm-copilot-mcp-integration": {
+    "title": "Conversational CRM",
+    "icon": "chat",
+    "steps": [
+      "Ask in chat",
+      "Route CRM commands",
+      "Update CRM records"
+    ]
+  },
+  "crm-freshdesk-go-high-level": {
+    "title": "Support to CRM",
+    "icon": "bridge",
+    "steps": [
+      "Freshdesk ticket",
+      "Validate contact",
+      "Sync to GoHighLevel"
+    ]
+  },
+  "crm-lead-engagement-automation": {
+    "title": "Lead follow-up",
+    "icon": "send",
+    "steps": [
+      "Close CRM lead",
+      "Personalize response",
+      "Send email or SMS"
+    ]
+  },
+  "escalation-error-monitoring": {
+    "title": "Workflow monitoring",
+    "icon": "alert",
+    "steps": [
+      "Detect a failure",
+      "Route the error",
+      "Alert the team"
+    ]
+  },
+  "ghl-make-workflow-automation": {
+    "title": "GoHighLevel + Make",
+    "icon": "bridge",
+    "steps": [
+      "Business event",
+      "Run Make scenario",
+      "Update GoHighLevel"
+    ]
+  },
+  "ghl-sales-funnel-checkout": {
+    "title": "Digital product checkout",
+    "icon": "cart",
+    "steps": [
+      "Sales page",
+      "Product checkout",
+      "Trigger automation"
+    ]
+  },
+  "ghl-subaccount-ai-agent": {
+    "title": "GoHighLevel AI agent",
+    "icon": "chat",
+    "steps": [
+      "Existing subaccount",
+      "Configure AI agent",
+      "Agent ready in CRM"
+    ]
+  },
+  "hermes-ai-agent-infrastructure": {
+    "title": "Hermes agent hosting",
+    "icon": "server",
+    "steps": [
+      "Secure access",
+      "Run Hermes in Docker",
+      "Persist agent memory"
+    ]
+  },
+  "home-services-voice-receptionist": {
+    "title": "AI voice receptionist",
+    "icon": "phone",
+    "steps": [
+      "Incoming call",
+      "Collect booking details",
+      "Sync CRM and calendar"
+    ]
+  },
+  "hospitality-booking-operations": {
+    "title": "Guest operations",
+    "icon": "home",
+    "steps": [
+      "Booking event",
+      "Verify guest details",
+      "Sync dashboard"
+    ]
+  },
+  "intake-voice-agent": {
+    "title": "Patient intake calls",
+    "icon": "phone",
+    "steps": [
+      "Call the patient",
+      "Collect intake info",
+      "Prepare for appointment"
+    ]
+  },
+  "jarvis-ai-operations-assistant": {
+    "title": "JARVIS command center",
+    "icon": "grid",
+    "steps": [
+      "Ask in plain language",
+      "Choose the right tool",
+      "Act in Slack or Asana"
+    ]
+  },
+  "job-scraper-to-wordpress": {
+    "title": "Arabic job publishing",
+    "icon": "document",
+    "steps": [
+      "Collect job posts",
+      "Deduplicate and rewrite",
+      "Publish to WordPress"
+    ]
+  },
+  "langgraph-agentic-chatbot": {
+    "title": "LangGraph chatbot",
+    "icon": "chat",
+    "steps": [
+      "Ask a question",
+      "Search with Tavily",
+      "Answer or export"
+    ]
+  },
+  "make-activate-deactivate-whatsapp": {
+    "title": "WhatsApp status sync",
+    "icon": "phone",
+    "steps": [
+      "Webhook arrives",
+      "Find subscriber",
+      "Update Airtable"
+    ]
+  },
+  "make-add-subscriber-klaviyo": {
+    "title": "Klaviyo subscriber sync",
+    "icon": "bridge",
+    "steps": [
+      "New SuiteDash contact",
+      "Process webhook",
+      "Add to Klaviyo list"
+    ]
+  },
+  "make-adds-new-subscriber-airtable": {
+    "title": "CRM to Airtable",
+    "icon": "bridge",
+    "steps": [
+      "SuiteDash contact",
+      "Map contact fields",
+      "Create Airtable record"
+    ]
+  },
+  "make-aweber-engagement-tracking": {
+    "title": "AWeber engagement",
+    "icon": "email",
+    "steps": [
+      "Read engagement",
+      "Route by activity",
+      "Update contact tags"
+    ]
+  },
+  "make-daily-mail": {
+    "title": "Daily image emails",
+    "icon": "photo",
+    "steps": [
+      "Load email records",
+      "Host images",
+      "Send once and mark sent"
+    ]
+  },
+  "make-daily-sending-messages": {
+    "title": "Personalized email sends",
+    "icon": "email",
+    "steps": [
+      "Scheduled run",
+      "Send via SendGrid",
+      "Log to Airtable"
+    ]
+  },
+  "make-master-flow-stripe-event-router": {
+    "title": "Stripe event router",
+    "icon": "card",
+    "steps": [
+      "Stripe webhook",
+      "Route payment event",
+      "Sync connected systems"
+    ]
+  },
+  "make-pagefly-shopify-blog": {
+    "title": "Tally to Shopify blog",
+    "icon": "document",
+    "steps": [
+      "Tally form response",
+      "Map article fields",
+      "Publish to Shopify"
+    ]
+  },
+  "make-pet-profile-report": {
+    "title": "Pet profile reports",
+    "icon": "document",
+    "steps": [
+      "Receive pet data",
+      "Parse profile fields",
+      "Save Airtable record"
+    ]
+  },
+  "make-ppd-subscription": {
+    "title": "Subscription manager",
+    "icon": "card",
+    "steps": [
+      "Subscription change",
+      "Route event in Make",
+      "Sync subscriber records"
+    ]
+  },
+  "make-suitedash-api-metadata": {
+    "title": "SuiteDash billing sync",
+    "icon": "card",
+    "steps": [
+      "Scheduled run",
+      "Read SuiteDash data",
+      "Sync Stripe billing"
+    ]
+  },
+  "marketing-intelligence-platform": {
+    "title": "Marketing intelligence",
+    "icon": "chart",
+    "steps": [
+      "Ads and call data",
+      "Analyze performance",
+      "Answer and report"
+    ]
+  },
+  "meeting-intelligence-action-system": {
+    "title": "Meeting follow-up",
+    "icon": "document",
+    "steps": [
+      "Meeting notes",
+      "Extract action items",
+      "Assign and share"
+    ]
+  },
+  "n8n-ats-resume-screener": {
+    "title": "Resume screening",
+    "icon": "document",
+    "steps": [
+      "Outlook resume",
+      "Match and score",
+      "Save shortlist"
+    ]
+  },
+  "rag-finance-application": {
+    "title": "RAG finance queries",
+    "icon": "chart",
+    "steps": [
+      "Transaction data",
+      "Retrieve context",
+      "Categorize and answer"
+    ]
+  },
+  "specialist-business-integrations": {
+    "title": "Business integrations",
+    "icon": "grid",
+    "steps": [
+      "Property and fleet data",
+      "Sync and route events",
+      "Notify in Slack"
+    ]
+  },
+  "stripe-payment-notification-system": {
+    "title": "Stripe payment alerts",
+    "icon": "card",
+    "steps": [
+      "Stripe payment event",
+      "Format notification",
+      "Notify the team"
+    ]
+  },
+  "support-dashboard-task-orchestration": {
+    "title": "Support task routing",
+    "icon": "grid",
+    "steps": [
+      "New support issue",
+      "Coordinate task status",
+      "Update Asana and Slack"
+    ]
+  },
+  "team-digests-reminders": {
+    "title": "Team digests",
+    "icon": "document",
+    "steps": [
+      "Slack and Asana activity",
+      "Summarize updates",
+      "Send team reminders"
+    ]
+  },
+  "voice-transcription-support-agents": {
+    "title": "Voice to support tasks",
+    "icon": "phone",
+    "steps": [
+      "Receive audio",
+      "Transcribe speech",
+      "Document and route"
+    ]
+  },
+  "whatsapp-receipt-processing": {
+    "title": "WhatsApp receipts",
+    "icon": "document",
+    "steps": [
+      "Receipt photo",
+      "Extract expense data",
+      "Save to Drive and Sheets"
+    ]
+  },
+  "youtube-automation-agents": {
+    "title": "YouTube AI agents",
+    "icon": "photo",
+    "steps": [
+      "Analyze the channel",
+      "Optimize video SEO",
+      "Create thumbnails"
+    ]
+  },
+  "ai-travel-agent-automation": {
+    "title": "AI trip planning",
+    "icon": "home",
+    "steps": [
+      "Tell it your plans",
+      "Compare trip options",
+      "Save itinerary to Notion"
+    ]
+  },
+  "ai-executive-assistant": {
+    "title": "AI executive assistant",
+    "icon": "grid",
+    "steps": [
+      "Ask for help",
+      "Route to a specialist",
+      "Act across work tools"
+    ]
+  }
+}

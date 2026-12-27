@@ -1,0 +1,61 @@
+---
+title: "Booking & guest operations"
+publishedAt: "2026-10-10"
+tag: "Business Operations"
+summary: "Booking, cancellation, guest verification, and dashboard synchronization across hospitality platforms."
+images:
+  - "/work/hospitality-booking-operations.svg"
+  - "/work/hospitality-booking-operations-workflow.svg"
+---
+
+## The challenge
+
+Booking, cancellation, guest verification, and dashboard synchronization across hospitality platforms.
+
+## System architecture
+
+Reservation events → Validate & synchronize → Dashboard + notifications.
+
+## What the system does
+
+- Receives new reservations through webhooks and booking email triggers.
+- Parses and validates booking fields before database writes and Slack notifications.
+- Related workflows handle cancellations, guest ID submission, verification, and conversations.
+- Eviivo booking ingestion upserts records into MySQL and alerts Slack when required data is missing.
+
+## Technologies
+
+n8n, Zeevou, Eviivo, Guesty, MySQL, Slack.
+
+## Business purpose
+
+Keep guest operations and internal booking records connected.
+
+## Included workflows
+
+This case study brings related components from the supplied Business Operations archive together.
+
+- Zeevou New Booking → Slack Notification
+- Zeevou Cancellation to BDB update
+- Booking Cancellation Email Handler
+- 360 Stays – Zeevou Booking to BDB and Slack
+- WAH – Zeevou Booking, cancellations and guest verification
+- WAH Zeevou Cancellation to BDB update
+- Guest ID Verification Automation
+- 360Stays - New Booking, Cancellations, Guest ID Submission
+- Guesty New Conversation to Slack
+- Eviivo New Booking → MySQL Dashboard
+- Booking Dashboard SQL fields
+- Boaxies New Booking - GHL Sync
+- YPH New Booking - GHL Sync
+- Hilltop New Booking - GHL Sync
+- HAFH New Booking - GHL Sync
+- MDPS New Booking - GHL Sync
+- Houslet New Booking - GHL Sync
+
+
+## Implementation evidence
+
+The workflow map is rendered from the supplied n8n export. It preserves the node names, node positions, and connection structure. The implementation uses MySQL, Slack.
+
+[Open the full workflow map](/work/hospitality-booking-operations-workflow.svg).

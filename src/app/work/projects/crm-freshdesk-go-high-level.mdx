@@ -1,0 +1,54 @@
+---
+title: "Freshdesk to GoHighLevel CRM bridge"
+publishedAt: "2026-10-10"
+tag: "Business Operations"
+summary: "Connects support enquiries to CRM contacts and opportunities with validation and ticket feedback."
+images:
+  - "/work/crm-freshdesk-go-high-level.svg"
+  - "/work/crm-freshdesk-go-high-level-workflow.svg"
+---
+
+## The challenge
+
+Connects support enquiries to CRM contacts and opportunities with validation and ticket feedback.
+
+## System architecture
+
+Support enquiry → Validate + resolve contact → Opportunity + ticket update.
+
+## What the system does
+
+- Extracts fields from Freshdesk ticket webhooks.
+- Validates and formats the enquiry before searching for an existing CRM contact.
+- Creates a contact when required and creates a GoHighLevel opportunity.
+- Posts a private note back to the Freshdesk ticket to connect support and CRM records.
+- Related workflows synchronize booking contacts and notify Slack about new CRM contacts.
+
+## Technologies
+
+n8n, Freshdesk, GoHighLevel, REST APIs.
+
+## Business purpose
+
+Preserve the handoff between customer support and sales operations.
+
+## Included workflows
+
+This case study brings related components from the supplied Business Operations archive together.
+
+- Freshdesk - GHL Automation
+- Freshdesk Enquiry → GoHighLevel Opportunity (v2)
+- GHL New Contact → Slack Notification
+- Boaxies New Booking - GHL Sync
+- YPH New Booking - GHL Sync
+- Hilltop New Booking - GHL Sync
+- HAFH New Booking - GHL Sync
+- MDPS New Booking - GHL Sync
+- Houslet New Booking - GHL Sync
+
+
+## Implementation evidence
+
+The workflow map is rendered from the supplied n8n export. It preserves the node names, node positions, and connection structure. The implementation uses Freshdesk, GoHighLevel, HTTP / API.
+
+[Open the full workflow map](/work/crm-freshdesk-go-high-level-workflow.svg).

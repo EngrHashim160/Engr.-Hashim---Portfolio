@@ -1,0 +1,57 @@
+---
+title: "Payment notification network"
+publishedAt: "2026-10-10"
+tag: "Business Operations"
+summary: "A family of Stripe payment workflows that routes financial events into team communication."
+images:
+  - "/work/stripe-payment-notification-system.svg"
+  - "/work/stripe-payment-notification-system-workflow.svg"
+---
+
+## The challenge
+
+A family of Stripe payment workflows that routes financial events into team communication.
+
+## System architecture
+
+Stripe event → Prepare payment context → Notify the right team.
+
+## What the system does
+
+- Processes Stripe payment events through webhook-driven workflows.
+- Formats payment information for Slack notifications.
+- Includes related configurations for multiple business brands and workflow versions.
+
+## Technologies
+
+n8n, Stripe, Slack, webhooks.
+
+## Business purpose
+
+Make payment events visible to operational teams.
+
+## Included workflows
+
+This case study brings related components from the supplied Business Operations archive together.
+
+- Stripe Payment Notifications to Slack
+- V2-Stripe Payment Notifications to Slack
+- V3-Stripe Payment Notifications to Slack
+- YPH-Creative Stripe Payment Notifications to Slack
+- YPH-Sowdens Stripe Payment Notifications to Slack
+- YPH-Ben Bournes Stripe Payment Notifications to Slack
+- YPH-Internal Stripe Payment Notifications to Slack
+- Luxaura UAE Stripe Payment Notifications to Slack
+- Luxaura UK Stripe Payment Notifications to Slack
+- 360 Stays Stripe Payment Notifications to Slack
+- LUX UK Payment failed stripe
+- 360 Stays Stripe Payment Notifications
+- WAH Payment Notification
+- MDPS Payment Notification
+
+
+## Implementation evidence
+
+The workflow map is rendered from the supplied n8n export. It preserves the node names, node positions, and connection structure. The implementation uses Stripe, Slack.
+
+[Open the full workflow map](/work/stripe-payment-notification-system-workflow.svg).

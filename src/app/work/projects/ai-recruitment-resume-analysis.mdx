@@ -1,0 +1,49 @@
+---
+title: "AI recruitment & resume analysis"
+publishedAt: "2026-10-10"
+tag: "AI & Agents"
+summary: "Document processing, structured AI evaluation, and candidate ranking against job requirements."
+images:
+  - "/work/ai-recruitment-resume-analysis.svg"
+  - "/work/ai-recruitment-resume-analysis-workflow.svg"
+---
+
+## The challenge
+
+Document processing, structured AI evaluation, and candidate ranking against job requirements.
+
+## System architecture
+
+Job + resumes → Extract & evaluate → Rank candidate matches.
+
+## What the system does
+
+- Retrieves a job description and resume files from Google Drive.
+- Routes supported PDF, DOCX, and text documents through extraction paths.
+- An AI agent evaluates candidate material; parsing and aggregation stages produce structured scores.
+- The matching workflow ranks candidates and selects a top-ten shortlist.
+- The archive also includes resume-analysis and screening-error workflows.
+
+## Technologies
+
+n8n, OpenAI, Google Drive, PDF processing.
+
+## Business purpose
+
+Turn resume documents into a structured shortlist for human review.
+
+## Included workflows
+
+This case study brings related components from the supplied Business Operations archive together.
+
+- HR-focused automation pipeline with AI
+- AI Recruitment Agent - Resume Analyser & Top 10 Matcher
+- AI Resume Analysis System
+- Resume Screening Error Handler
+
+
+## Implementation evidence
+
+The workflow map is rendered from the supplied n8n export. It preserves the node names, node positions, and connection structure. The implementation uses Google Docs, Google Drive, AI Agent, OpenAI, Slack, HTTP / API.
+
+[Open the full workflow map](/work/ai-recruitment-resume-analysis-workflow.svg).

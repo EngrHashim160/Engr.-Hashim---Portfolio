@@ -1,0 +1,48 @@
+---
+title: "Voice transcription & support agents"
+publishedAt: "2026-10-10"
+tag: "AI & Agents"
+summary: "Audio-to-document workflows and voice support automation with structured downstream actions."
+images:
+  - "/work/voice-transcription-support-agents.svg"
+  - "/work/voice-transcription-support-agents-workflow.svg"
+---
+
+## The challenge
+
+Audio-to-document workflows and voice support automation with structured downstream actions.
+
+## System architecture
+
+Recording or voice request → Transcribe & process → Document or support action.
+
+## What the system does
+
+- Accepts recordings through a form or webhook; the webhook path converts base64 audio to binary.
+- Uses the Whisper API to transcribe audio and an AI agent to refine the transcript.
+- Builds a document, uploads it to Google Drive, and sends an email with the result.
+- The related voice support workflow provides a separate support-ticket automation path.
+
+## Technologies
+
+n8n, OpenAI Whisper, Google Drive, email, webhooks.
+
+## Business purpose
+
+Make recorded conversations usable in documentation and support processes.
+
+## Included workflows
+
+This case study brings related components from the supplied Business Operations archive together.
+
+- AI Voice Support Ticket Agent
+- Call Switch Transcription AI agent
+- Call Switch Transcription AI agent - Webhook
+- Call Transcription Agent v4
+
+
+## Implementation evidence
+
+The workflow map is rendered from the supplied n8n export. It preserves the node names, node positions, and connection structure. The implementation uses OpenAI, AI Agent, Google Drive, Webhook.
+
+[Open the full workflow map](/work/voice-transcription-support-agents-workflow.svg).

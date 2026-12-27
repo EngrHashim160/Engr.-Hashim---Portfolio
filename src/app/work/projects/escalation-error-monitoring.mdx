@@ -1,0 +1,49 @@
+---
+title: "Escalation & error monitoring"
+publishedAt: "2026-10-10"
+tag: "Business Operations"
+summary: "Routes operational escalations and workflow failures to visible team communication channels."
+images:
+  - "/work/escalation-error-monitoring.svg"
+  - "/work/escalation-error-monitoring-workflow.svg"
+---
+
+## The challenge
+
+Routes operational escalations and workflow failures to visible team communication channels.
+
+## System architecture
+
+Failure or escalation → Route operational context → Notify + follow up.
+
+## What the system does
+
+- Connects escalation emails and end-to-end escalation workflows with Slack notifications.
+- Includes distinct paths for invoices, facilities management, and housekeeping.
+- A workflow-error handler provides a related monitoring path.
+
+## Technologies
+
+n8n, Slack, email, webhooks.
+
+## Business purpose
+
+Give operational exceptions a clear route to the responsible team.
+
+## Included workflows
+
+This case study brings related components from the supplied Business Operations archive together.
+
+- Una Escalation Email to Slack Notification
+- Una Escalation End to End Automation
+- Error Workflow
+- UNA Escalations Invoices
+- UNA Escalation FM
+- UNA Escalation HKM
+
+
+## Implementation evidence
+
+The workflow map is rendered from the supplied n8n export. It preserves the node names, node positions, and connection structure. The implementation uses Slack, Google Sheets.
+
+[Open the full workflow map](/work/escalation-error-monitoring-workflow.svg).

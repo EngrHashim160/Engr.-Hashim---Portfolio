@@ -1,0 +1,56 @@
+---
+title: "Team summaries & reminders"
+publishedAt: "2026-10-10"
+tag: "Business Operations"
+summary: "Slack digests, Asana summaries, staff notifications, and recurring operational reminders."
+images:
+  - "/work/team-digests-reminders.svg"
+  - "/work/team-digests-reminders-workflow.svg"
+---
+
+## The challenge
+
+Slack digests, Asana summaries, staff notifications, and recurring operational reminders.
+
+## System architecture
+
+Scheduled activity → Collect + summarize → Team digest or reminder.
+
+## What the system does
+
+- Collects channel activity and prepares AI-assisted summaries.
+- Includes daily Slack summaries, multi-channel reminders, and Asana evening summaries.
+- Related workflows notify teams about staff check-ins and guest-service reminders.
+
+## Technologies
+
+n8n, Slack, Asana, OpenAI, schedules.
+
+## Business purpose
+
+Surface the updates and outstanding actions teams need each day.
+
+## Included workflows
+
+This case study brings related components from the supplied Business Operations archive together.
+
+- Daily Slack Channel AI Summary Agent
+- Daily Slack Channel Summarizer
+- Operations Summary AI Agent
+- Slack Multi-Channel Reminders - Custom Bot
+- Guest Services UK reminder workflow
+- 2nd Summarizer
+- Operations Summary AI Agent v3
+- Staff Check-in Notifier - Polling Version
+- Asana Evening Summary → Slack DM (HTTP)
+- 3 - JARVIS Tool — summarise_channel
+- 10 - JARVIS Tool — send_asana_reminder
+- el_02_summarise_channel
+- el_07_send_asana_reminder
+
+
+## Implementation evidence
+
+The workflow map is rendered from the supplied n8n export. It preserves the node names, node positions, and connection structure. The implementation uses Memory, AI Agent, Slack, HTTP / API.
+
+[Open the full workflow map](/work/team-digests-reminders-workflow.svg).
