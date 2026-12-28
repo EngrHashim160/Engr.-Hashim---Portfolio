@@ -9,7 +9,7 @@ const person = {
   get emailLink() { return `mailto:${this.email}`; },
   get name() { return `${this.firstName} ${this.lastName}`; },
   role: "AI & Automation Engineer",
-  avatar: "/images/hashim-monogram.png",
+  avatar: "/images/hashim-profile.jpg",
   location: "Islamabad, Pakistan",
   languages: [],
 };
